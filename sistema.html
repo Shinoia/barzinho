@@ -1151,10 +1151,10 @@
         }
 
         // ---------- atualização automática do aplicativo (iPad): compara a versão do site no servidor e recarrega sozinho ----------
-        var VERSAO_SITE = 'Barzinho-24/11';
+        var VERSAO_SITE = '22/12-A';
         function atualizarRotuloVersao() {
             var r = document.getElementById('rotulo-versao');
-            if (r) r.textContent = 'site v' + VERSAO_SITE + (estado.usuario ? ' · script ' + (estado.versao || '?') : '');
+            if (r) r.textContent = 'Si v' + VERSAO_SITE + ' - Pla v' + String((estado.usuario && estado.versao) || '---').replace(/^v/i, '');
         }
         (function() {
             var rotulo = document.createElement('div');
